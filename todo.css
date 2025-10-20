@@ -1,0 +1,64 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(226, 222, 222);
+    margin: 0;
+}
+
+h1{
+    opacity: 20%;
+    color: rgb(75, 0, 75);
+    font-size: 5rem;
+}
+
+form{
+    box-shadow:  2px 2px 2px 2px palevioletred;
+    max-width: 100%;
+    width: 400px ;
+    text-align: center;
+}
+
+input{
+    font-size: 2rem;
+    border: none;
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.input::placeholder{
+    color:rgb(176, 176, 176);
+}
+
+input:focus{
+    border: 2px solid palevioletred;
+}
+
+.todos{
+    background-color: white;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+ .todos li{
+    border-top: 1px solid palevioletred;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+ }
+
+ .todos li.completed{
+    text-decoration: line-through;
+    opacity: 50%;
+    color: rgb(92, 92, 92);
+ }
+
+small{
+    text-align: center;
+    margin-top: 2rem;
+    color:rgb(200, 41, 203) ;
+}
